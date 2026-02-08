@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact / Job Application Form</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page">
+    <div class="form-card">
+      <div id="formView">
+        <header class="form-header">
+          <h1>Get in Touch Form</h1>
+          <p>Submit your details and we’ll get back to you soon.</p>
+        </header>
+
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name">
+            <span class="error" id="nameError" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+            <span class="error" id="emailError" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone <span class="required">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. +1 234 567 8900" autocomplete="tel">
+            <span class="error" id="phoneError" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about yourself or your inquiry..." autocomplete="off"></textarea>
+            <span class="error" id="messageError" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+
+      <div id="successView" class="success-view" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h2 class="success-title">Thank you!</h2>
+        <p class="success-intro">We’ve received your details. Here’s what you sent:</p>
+        <dl class="success-details">
+          <dt>Name</dt>
+          <dd id="successName"></dd>
+          <dt>Email</dt>
+          <dd id="successEmail"></dd>
+          <dt>Phone</dt>
+          <dd id="successPhone"></dd>
+          <dt>Message</dt>
+          <dd id="successMessage"></dd>
+        </dl>
+        <button type="button" class="submit-btn" id="submitAnotherBtn">Submit another</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
